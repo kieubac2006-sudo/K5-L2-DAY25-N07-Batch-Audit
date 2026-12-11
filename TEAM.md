@@ -1,50 +1,30 @@
-# TEAM · Day 25
+# ĐỘI · Ngày 25
 
-- Mã nhóm:
-- Lớp:
-
-Mỗi người có một mã vai `P1` … `P5`; dùng đúng mã này trong mọi nhật ký. T4 có 3 vòng, sau mỗi vòng lô chuyển sang người kế tiếp, nên mỗi lô qua 3 người. `lo1` … `lo6` trong bảng là 6 lô; số lô trong ô là lô bạn phụ trách ở vòng đó.
+- Mã nhóm: N07
+- Lớp: L2
 
 ## Thành viên
 
-Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu cột này với tên tệp báo cáo cá nhân.
-
 | MSSV | Họ và tên | Mã vai | Phần việc |
-| --- | --- | --- | --- |
-| | | | |
+| :--- | :--- | :--- | :--- |
+| 2A202603338 | Trần Khánh Chi | P1 | Trưởng nhóm chuyên môn: lập `audit_plan.md`, chuẩn hóa mã lỗi, luật định & `root_cause` |
+| 2A202603317 | Kiều Xuân Bắc | P2 | Phụ trách Script & Máy chính (6 lô): viết `src/batch_checks.py`, `src/fix_lot.py`, xuất `batch_report.json` & `script_note.md` |
+| 2A202603337 | Khưu Minh Phú | P3 | Phụ trách Nhật ký & Phiếu lỗi: kiểm soát ngân sách 40 lượt (`audit_log.csv`, `fix_log.csv`), viết `model_defect_report.md` & `tickets/TK-*.md` |
+| 2A202604069 | Vũ Gia Khang | P4 | Phụ trách QC & Quyết định: chạy QC ≥ 60 hộp (`qc.csv`), chốt `decision.md` & `diagnosis.json` |
+| 2A202603252 | Phan Đình Giáp | P5 | Điều phối tiến độ & Báo cáo: nhắc mốc giờ/đổi vòng T4, soát tên tệp & Git tag, tổng hợp `present.pdf` & `group_report.md` |
 
-## Chia vòng
+## Chia vòng T4 (Nhóm 5 người)
 
-**Nhóm 3 người**
+| Vòng | P1 (Khánh Chi) | P2 (Xuân Bắc) | P3 (Minh Phú) | P4 (Gia Khang) | P5 (Đình Giáp) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **1 · Đọc báo cáo kịch bản** | lo1, lo2 | lo3 | lo4 | lo5 | lo6 |
+| **2 · Mở hộp và sửa** | lo6 | lo1, lo2 | lo3 | lo4 | lo5 |
+| **3 · Xác minh sau sửa** | lo5 | lo6 | lo1, lo2 | lo3 | lo4 |
 
-| Vòng | P1 | P2 | P3 |
-| --- | --- | --- | --- |
-| 1 · Đọc báo cáo script | lo1, lo2 | lo3, lo4 | lo5, lo6 |
-| 2 · Mở box và sửa | lo5, lo6 | lo1, lo2 | lo3, lo4 |
-| 3 · Xác minh sau sửa | lo3, lo4 | lo5, lo6 | lo1, lo2 |
+## Phân bổ máy giữ task CVAT
 
-**Nhóm 4 người**
-
-| Vòng | P1 | P2 | P3 | P4 |
-| --- | --- | --- | --- | --- |
-| 1 · Đọc báo cáo script | lo1, lo2 | lo3, lo4 | lo5 | lo6 |
-| 2 · Mở box và sửa | lo6 | lo1, lo2 | lo3, lo4 | lo5 |
-| 3 · Xác minh sau sửa | lo5 | lo6 | lo1, lo2 | lo3, lo4 |
-
-**Nhóm 5 người**
-
-| Vòng | P1 | P2 | P3 | P4 | P5 |
-| --- | --- | --- | --- | --- | --- |
-| 1 · Đọc báo cáo script | lo1, lo2 | lo3 | lo4 | lo5 | lo6 |
-| 2 · Mở box và sửa | lo6 | lo1, lo2 | lo3 | lo4 | lo5 |
-| 3 · Xác minh sau sửa | lo5 | lo6 | lo1, lo2 | lo3 | lo4 |
-
-| Vai trò | Thành viên |
-| --- | --- |
-| Phụ trách hướng dẫn: kế hoạch, mã lỗi, luật quyết định, nguyên nhân gốc | |
-| Phụ trách script: `batch_checks.py`, `fix_lot.py` | |
-| Phụ trách nhật ký: nhật ký mở box và sửa, ngân sách, báo cáo lỗi model, phiếu lỗi | |
-| Phụ trách QC: QC ≥ 60 box, `qc.csv`, `decision.md` | |
-| Thành viên thứ 5: nhắc giờ, đổi vòng, tên tệp, slide | |
-
-Làm lô nào thì ngồi máy giữ task của lô đó; máy chung giữ đủ 6 lô (xem [RULES](RULES.md)). Mỗi người ghi một quyết định mình đã đổi sau khi mở box, đưa vào slide 4.
+- **Máy P2 (Kiều Xuân Bắc — Máy chính):** Giải nén đủ 6 lô (`lo1`–`lo6`) trong `data/` để chạy script tổng hợp và QC; giữ task CVAT **`lo1`, `lo2`**.
+- **Máy P1 (Trần Khánh Chi):** Giữ task CVAT **`lo3`**.
+- **Máy P3 (Khưu Minh Phú):** Giữ task CVAT **`lo4`**.
+- **Máy P4 (Vũ Gia Khang):** Giữ task CVAT **`lo5`**.
+- **Máy P5 (Phan Đình Giáp):** Giữ task CVAT **`lo6`**.
