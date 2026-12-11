@@ -1,0 +1,17 @@
+﻿lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo1,s05f39,p9,Cyclist,2,P2,Y,E6,nang,box,N,pp_id=464; box ma cay ven duong le trai
+lo1,s05f39,p8,Car,2,P2,Y,OK,,box,N,pp_id=788; CVAT ID=185; xe that bam mat duong; khong co loi z tai mau nay
+lo1,s01f29,p10,Car,2,P2,Y,E6,nang,box,N,pp_id=268; box ma cay ven duong; Car that bam sat mat duong
+lo1,s01f29,p11,Car,2,P2,Y,E6,nang,box,N,pp_id=518; box ma cay ven duong; Car that bam sat mat duong
+lo2,s01f05,p3,Cyclist,2,P2,Y,E6,nang,box,N,CVAT ID=3; box ma tren cot/cay; lo2 khong co pp_id/score/warn
+lo2,s01f05,p1,Car,2,P2,Y,E1,nang,box,N,CVAT ID=1; Car nguoc huong
+lo2,s03f33,p9,Bus,2,P2,Y,E7,chinh,lot,N,CVAT ID=86; Bus lech ngang XY so voi point cloud; xac nhan L-XY va L-YAW
+lo3,s01f33,ID-khong-ghi-1,Car,2,P3,Y,E6,nang,box,N,Box ma giua long duong trong; CVAT box ID/vi tri pN chua duoc cung cap
+lo3,s01f33,ID-khong-ghi-2,Car,2,P3,Y,OK,,box,N,"Car that tren lan, box om khit va dung huong; CVAT box ID/vi tri pN chua duoc cung cap"
+lo4,s02f06,p25,Car,2,P4,Y,E3,nang,lot,N,Car kich thuoc lech dong nhat; xac nhan can scale xap xi 1.22
+lo4,s02f06,p1,Car,2,P4,Y,E3,nang,lot,N,Car kich thuoc lech dong nhat; xac nhan L-SIZE
+lo4,s03f52,ID61,Car,2,P4,Y,E6,nang,lot,N,"Frame co 42 box trong khi camera chi co khoang 5-6 xe that; box ma E6, bo sot xe E5; vi tri pN chua duoc cung cap"
+lo5,s01f18,p29,Car,2,P5,Y,E6,nang,box,N,pp_id=497; score=0.16; box giua long duong trong
+lo5,s01f18,p21,Pedestrian,2,P5,Y,E6,nang,box,N,CVAT ID=21; gan nham cot/cay thanh Pedestrian; co bo sot xe E5 va lech tam cuc bo E7
+lo6,s01f43,p31,Cyclist,2,P1,Y,E2,nang,lot,N,pp_id=962; score=0.45; xac nhan hop bay cao khoang 0.5-0.6 m tren mat duong; co box ma cay ven duong E6
+lo6,s01f43,p33,Car,2,P1,Y,E2,nang,lot,N,Car ID=33; doi chieu them Car ID=34 trong cung frame (khong tinh them luot mo); cung xac nhan L-Z

@@ -1,0 +1,5 @@
+﻿lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+lo2,s01f05:p1,Car,dyaw,+3.141593 rad (pi),P2 CVAT-confirmed E1; reverse-facing Car; correct only the reviewed box,1,original yaw,yaw+pi; footprint unchanged,post-fix batch: no lot flag; CVAT after-fix recheck pending
+lo2,s03f33:p9,Bus,dx/dy,+0.30 m / +0.20 m,P2 CVAT E7; local Bus center adjustment; local point-support grid 60 to 65,1,original center,"x+0.30,y+0.20",post-fix batch: no lot flag; CVAT after-fix recheck pending
+lo4,all,Car,scale_l/scale_w/scale_h,1.22 / 1.22 / 1.22,P4 confirmed L-SIZE/E3; median 3.54x1.49x1.27 m; 135/135 outside range,135,median 3.54x1.49x1.27,median about 4.32x1.82x1.55; keep-base,post-fix L-SIZE cleared; L-Z Cyclist remains; CVAT recheck pending
+lo6,all,all,dz,-0.60 m,"P1 confirmed L-Z/E2; class median base offsets +0.510,+0.670,+0.608 m",192,"class offsets +0.510,+0.670,+0.608 m","expected offsets -0.090,+0.070,+0.008 m",post-fix L-Z cleared; L-SIZE Pedestrian 3/5 remains; QC pending

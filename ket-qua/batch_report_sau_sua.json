@@ -1,0 +1,109 @@
+[
+  {
+    "lot": "lo1",
+    "flag": true,
+    "type": "L-Z",
+    "evidence": {
+      "median_base_car": -1.627,
+      "n_car": 141,
+      "median_base_cyclist": -1.183,
+      "n_cyclist": 69,
+      "ref_cyclist": -1.56,
+      "median_base_pedestrian": -1.14,
+      "n_pedestrian": 9,
+      "ref_pedestrian": -1.46
+    },
+    "rule": "batch_rule_base"
+  },
+  {
+    "lot": "lo2",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {}
+  },
+  {
+    "lot": "lo3",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {}
+  },
+  {
+    "lot": "lo4",
+    "flag": true,
+    "type": "L-Z",
+    "evidence": {
+      "median_base_car": -1.699,
+      "n_car": 135,
+      "median_base_cyclist": -1.139,
+      "n_cyclist": 30,
+      "ref_cyclist": -1.56,
+      "median_base_pedestrian": -1.567,
+      "n_pedestrian": 5
+    },
+    "rule": "batch_rule_base"
+  },
+  {
+    "lot": "lo5",
+    "flag": true,
+    "type": "L-SIZE",
+    "evidence": {
+      "classes": [
+        "Pedestrian"
+      ],
+      "car": {
+        "n": 123,
+        "outside_n": 38,
+        "outside_rate": 0.309,
+        "median_scale_ratio": 0.901,
+        "coherent_ratio_fraction": 0.547
+      },
+      "cyclist": {
+        "n": 49,
+        "outside_n": 3,
+        "outside_rate": 0.061,
+        "median_scale_ratio": 0.755,
+        "coherent_ratio_fraction": 0.395
+      },
+      "pedestrian": {
+        "n": 10,
+        "outside_n": 8,
+        "outside_rate": 0.8,
+        "median_scale_ratio": 1.315,
+        "coherent_ratio_fraction": 0.233
+      }
+    },
+    "rule": "batch_rule_size"
+  },
+  {
+    "lot": "lo6",
+    "flag": true,
+    "type": "L-SIZE",
+    "evidence": {
+      "classes": [
+        "Pedestrian"
+      ],
+      "car": {
+        "n": 128,
+        "outside_n": 60,
+        "outside_rate": 0.469,
+        "median_scale_ratio": 0.882,
+        "coherent_ratio_fraction": 0.615
+      },
+      "cyclist": {
+        "n": 59,
+        "outside_n": 2,
+        "outside_rate": 0.034,
+        "median_scale_ratio": 0.752,
+        "coherent_ratio_fraction": 0.356
+      },
+      "pedestrian": {
+        "n": 5,
+        "outside_n": 3,
+        "outside_rate": 0.6,
+        "median_scale_ratio": 1.254,
+        "coherent_ratio_fraction": 0.333
+      }
+    },
+    "rule": "batch_rule_size"
+  }
+]

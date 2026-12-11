@@ -109,7 +109,7 @@ def rule_points(box, ctx):
 # ---- Lot rules. Each returns {"flag", "type", "evidence"}. ----
 
 def batch_rule_base(lot, ctx):
-    """Example: median box base per class against REF_BASE. Threshold 0.25 m is a placeholder."""
+    """Flag systematic height offsets by class (minimum 5 boxes; 0.30 m threshold)."""
     evidence, flag = {}, False
     for cls, ref in REF_BASE.items():
         values = [base(b) for b in lot if b["label"] == cls]
@@ -118,13 +118,90 @@ def batch_rule_base(lot, ctx):
         median = round(statistics.median(values), 3)
         evidence[f"median_base_{cls.lower()}"] = median
         evidence[f"n_{cls.lower()}"] = len(values)
-        if abs(median - ref) > 0.25:
+        if abs(median - ref) > 0.30:
             flag = True
             evidence[f"ref_{cls.lower()}"] = ref
     return {"flag": flag, "type": "L-Z" if flag else "L-NONE", "evidence": evidence}
 
 
-# Add batch_rule_* for the other lot-level types you planned (L-YAW, L-SIZE, L-XY, ...).
+def batch_rule_size(lot, ctx):
+    """Flag when >50% of a class is outside Table 4.3, or a common scale is apparent.
+
+    Common scale is estimated with the median ratio of each box dimension to the
+    corresponding class reference midpoint. A scale flag requires at least 5 boxes
+    and at least 60% of ratios within 0.05 of the same factor, itself >15% from 1.
+    """
+    evidence, bad_classes = {}, []
+    for cls, bounds in SIZES.items():
+        group = [b for b in lot if b["label"] == cls]
+        if len(group) < 5:
+            continue
+        outside = [b for b in group if any(not low <= b[k] <= high
+                                           for k, (low, high) in zip("lwh", bounds))]
+        ratio_refs = [((low + high) / 2) for low, high in bounds]
+        ratios = [b[k] / ref for b in group for k, ref in zip("lwh", ratio_refs)]
+        scale = statistics.median(ratios)
+        coherent = sum(abs(r - scale) <= 0.05 for r in ratios) / len(ratios)
+        outside_rate = len(outside) / len(group)
+        evidence[cls.lower()] = {"n": len(group), "outside_n": len(outside),
+                                 "outside_rate": round(outside_rate, 3),
+                                 "median_scale_ratio": round(scale, 3),
+                                 "coherent_ratio_fraction": round(coherent, 3)}
+        if outside_rate > 0.5 or (abs(scale - 1) > 0.15 and coherent >= 0.60):
+            bad_classes.append(cls)
+    return {"flag": bool(bad_classes), "type": "L-SIZE" if bad_classes else "L-NONE",
+            "evidence": {"classes": bad_classes, **evidence}}
+
+
+def batch_rule_yaw(lot, ctx):
+    """Detect degree-like yaw encodings and anomalous concentration near quarter-turns.
+
+    This is a screening heuristic, not proof of incorrect orientation; human CVAT
+    review is required before any global correction.
+    """
+    if len(lot) < 8:
+        return {"flag": False, "type": "L-NONE", "evidence": {"n": len(lot)}}
+    yaws = [b["yaw"] for b in lot]
+    # Raw values are modulo 2π by read_lot, so degree values often collapse around
+    # 0, 2π, or unrelated repeating residues. Record concentration at common offsets.
+    bins = [sum(abs(((yaw - angle + math.pi) % math.tau) - math.pi) < 0.12 for yaw in yaws)
+            for angle in (0, math.pi / 2, math.pi, 3 * math.pi / 2)]
+    peak = max(bins) / len(yaws)
+    evidence = {"n": len(yaws), "quarter_turn_peak_fraction": round(peak, 3),
+                "quarter_turn_counts": bins}
+    flagged = peak >= 0.80
+    return {"flag": flagged, "type": "L-YAW" if flagged else "L-NONE", "evidence": evidence}
+
+
+def batch_rule_xy(lot, ctx):
+    """Screen for degenerate/transposed-like planar coordinates using robust spreads.
+
+    Without a reference map this cannot identify a constant translation; it only
+    flags near-identical x/y distributions as a cue for targeted review.
+    """
+    if len(lot) < 8:
+        return {"flag": False, "type": "L-NONE", "evidence": {"n": len(lot)}}
+    xs, ys = [b["x"] for b in lot], [b["y"] for b in lot]
+    sx, sy = statistics.pstdev(xs), statistics.pstdev(ys)
+    evidence = {"n": len(lot), "x_median": round(statistics.median(xs), 3),
+                "y_median": round(statistics.median(ys), 3), "x_sd": round(sx, 3), "y_sd": round(sy, 3)}
+    # A collapsed axis is suspicious; otherwise translation/swap needs reference data.
+    flagged = min(sx, sy) < 0.05 and max(sx, sy) > 1.0
+    return {"flag": flagged, "type": "L-XY" if flagged else "L-NONE", "evidence": evidence}
+
+
+def batch_rule_other(lot, ctx):
+    """Flag a dominant suspicious class-label mix only when a class is a tiny minority.
+
+    This is deliberately a review cue, not a semantic relabeling decision.
+    """
+    counts = {cls: sum(b["label"] == cls for b in lot) for cls in SIZES}
+    total = sum(counts.values())
+    if total < 10:
+        return {"flag": False, "type": "L-NONE", "evidence": {"counts": counts, "n": total}}
+    rare = [cls for cls, count in counts.items() if 0 < count / total < 0.01]
+    evidence = {"counts": counts, "n": total, "rare_nonzero_classes": rare}
+    return {"flag": bool(rare), "type": "L-OTHER" if rare else "L-NONE", "evidence": evidence}
 
 
 def read_lot(path):
