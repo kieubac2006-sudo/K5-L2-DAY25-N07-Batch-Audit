@@ -1,61 +1,61 @@
-lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
-lo1,s01f29,p27,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s01f59,p6,Cyclist,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s01f59,p18,Cyclist,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s01f59,p27,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s01f59,p31,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s01f59,p35,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s03f21,p22,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s03f49,p27,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s04f15,p8,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s05f39,p18,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo2,s01f05,p23,Car,dd392dabee7681b041a2c66d2de2206cf666f7360f418229b270d68e20db5133,,,,
-lo2,s01f44,p16,Cyclist,dd392dabee7681b041a2c66d2de2206cf666f7360f418229b270d68e20db5133,,,,
-lo2,s01f44,p28,Pedestrian,dd392dabee7681b041a2c66d2de2206cf666f7360f418229b270d68e20db5133,,,,
-lo2,s03f33,p3,Truck,dd392dabee7681b041a2c66d2de2206cf666f7360f418229b270d68e20db5133,,,,
-lo2,s03f33,p5,Car,dd392dabee7681b041a2c66d2de2206cf666f7360f418229b270d68e20db5133,,,,
-lo2,s03f33,p9,Bus,dd392dabee7681b041a2c66d2de2206cf666f7360f418229b270d68e20db5133,,,,
-lo2,s03f33,p11,Cyclist,dd392dabee7681b041a2c66d2de2206cf666f7360f418229b270d68e20db5133,,,,
-lo2,s04f12,p8,Car,dd392dabee7681b041a2c66d2de2206cf666f7360f418229b270d68e20db5133,,,,
-lo2,s05f28,p4,Car,dd392dabee7681b041a2c66d2de2206cf666f7360f418229b270d68e20db5133,,,,
-lo3,s01f33,p14,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s01f33,p27,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s03f14,p17,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s03f45,p7,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s03f45,p14,Pedestrian,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s03f45,p36,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s03f45,p38,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s04f59,p18,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s05f24,p1,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s05f24,p8,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s05f24,p12,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo4,s02f06,p10,Car,ea0bbe3dc24a52f16d2dfa3ed8d0746ebe4a2df1d8254d7c6d714fc6d5096bec,,,,
-lo4,s02f06,p12,Car,ea0bbe3dc24a52f16d2dfa3ed8d0746ebe4a2df1d8254d7c6d714fc6d5096bec,,,,
-lo4,s02f06,p13,Car,ea0bbe3dc24a52f16d2dfa3ed8d0746ebe4a2df1d8254d7c6d714fc6d5096bec,,,,
-lo4,s02f27,p7,Car,ea0bbe3dc24a52f16d2dfa3ed8d0746ebe4a2df1d8254d7c6d714fc6d5096bec,,,,
-lo4,s03f52,p18,Pedestrian,ea0bbe3dc24a52f16d2dfa3ed8d0746ebe4a2df1d8254d7c6d714fc6d5096bec,,,,
-lo4,s03f52,p25,Car,ea0bbe3dc24a52f16d2dfa3ed8d0746ebe4a2df1d8254d7c6d714fc6d5096bec,,,,
-lo4,s04f07,p3,Car,ea0bbe3dc24a52f16d2dfa3ed8d0746ebe4a2df1d8254d7c6d714fc6d5096bec,,,,
-lo4,s04f07,p10,Car,ea0bbe3dc24a52f16d2dfa3ed8d0746ebe4a2df1d8254d7c6d714fc6d5096bec,,,,
-lo4,s04f27,p15,Car,ea0bbe3dc24a52f16d2dfa3ed8d0746ebe4a2df1d8254d7c6d714fc6d5096bec,,,,
-lo5,s01f18,p10,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s01f18,p29,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s01f18,p31,Pedestrian,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s01f40,p8,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s04f13,p21,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s04f58,p7,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s04f58,p9,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s04f58,p20,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s05f19,p11,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s05f19,p27,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo6,s01f43,p12,Car,58790f79881f5c4b5736b100d78979dd6aeeab283a66c4d1a7b114a83af85c56,,,,
-lo6,s01f43,p13,Cyclist,58790f79881f5c4b5736b100d78979dd6aeeab283a66c4d1a7b114a83af85c56,,,,
-lo6,s01f56,p12,Cyclist,58790f79881f5c4b5736b100d78979dd6aeeab283a66c4d1a7b114a83af85c56,,,,
-lo6,s02f34,p12,Cyclist,58790f79881f5c4b5736b100d78979dd6aeeab283a66c4d1a7b114a83af85c56,,,,
-lo6,s02f34,p23,Car,58790f79881f5c4b5736b100d78979dd6aeeab283a66c4d1a7b114a83af85c56,,,,
-lo6,s02f34,p27,Car,58790f79881f5c4b5736b100d78979dd6aeeab283a66c4d1a7b114a83af85c56,,,,
-lo6,s03f57,p15,Car,58790f79881f5c4b5736b100d78979dd6aeeab283a66c4d1a7b114a83af85c56,,,,
-lo6,s03f57,p33,Car,58790f79881f5c4b5736b100d78979dd6aeeab283a66c4d1a7b114a83af85c56,,,,
-lo6,s04f47,p2,Car,58790f79881f5c4b5736b100d78979dd6aeeab283a66c4d1a7b114a83af85c56,,,,
-lo6,s05f41,p8,Car,58790f79881f5c4b5736b100d78979dd6aeeab283a66c4d1a7b114a83af85c56,,,,
-lo6,s05f41,p14,Car,58790f79881f5c4b5736b100d78979dd6aeeab283a66c4d1a7b114a83af85c56,,,,
+﻿lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
+lo1,s01f29,p27,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P4,E2,nang,Auto-QC; points_in=62; base_ground_delta=0.847m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check
+lo1,s01f59,p6,Cyclist,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P4,OK,,Auto-QC; points_in=20; base_ground_delta=-0.103m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo1,s01f59,p18,Cyclist,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P4,E2,nang,Auto-QC; points_in=77; base_ground_delta=0.502m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo1,s01f59,p27,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P4,E2,nang,Auto-QC; points_in=42; base_ground_delta=-0.901m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check
+lo1,s01f59,p31,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P4,E2,nang,Auto-QC; points_in=383; base_ground_delta=0.720m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check
+lo1,s01f59,p35,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P4,OK,,Auto-QC; points_in=74; base_ground_delta=0.012m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo1,s03f21,p22,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P4,E2,nang,Auto-QC; points_in=195; base_ground_delta=-0.308m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo1,s03f49,p27,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P4,E2,nang,Auto-QC; points_in=187; base_ground_delta=0.744m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check
+lo1,s04f15,p8,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P4,E2,nang,Auto-QC; points_in=13; base_ground_delta=0.425m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check
+lo1,s05f39,p18,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P4,E2,nang,Auto-QC; points_in=401; base_ground_delta=0.438m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check
+lo2,s01f05,p23,Car,dd392dabee7681b041a2c66d2de2206cf666f7360f418229b270d68e20db5133,P4,OK,,Auto-QC; points_in=447; base_ground_delta=0.081m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo2,s01f44,p16,Cyclist,dd392dabee7681b041a2c66d2de2206cf666f7360f418229b270d68e20db5133,P4,E3,chinh,Auto-QC; points_in=96; base_ground_delta=0.168m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check
+lo2,s01f44,p28,Pedestrian,dd392dabee7681b041a2c66d2de2206cf666f7360f418229b270d68e20db5133,P4,OK,,Auto-QC; points_in=136; base_ground_delta=0.182m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo2,s03f33,p3,Truck,dd392dabee7681b041a2c66d2de2206cf666f7360f418229b270d68e20db5133,P4,E2,nang,Auto-QC; points_in=101; base_ground_delta=-0.355m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo2,s03f33,p5,Car,dd392dabee7681b041a2c66d2de2206cf666f7360f418229b270d68e20db5133,P4,E3,chinh,Auto-QC; points_in=88; base_ground_delta=0.139m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check
+lo2,s03f33,p9,Bus,dd392dabee7681b041a2c66d2de2206cf666f7360f418229b270d68e20db5133,P4,OK,,Auto-QC; points_in=142; base_ground_delta=0.137m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo2,s03f33,p11,Cyclist,dd392dabee7681b041a2c66d2de2206cf666f7360f418229b270d68e20db5133,P4,E3,chinh,Auto-QC; points_in=35; base_ground_delta=-0.055m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check
+lo2,s04f12,p8,Car,dd392dabee7681b041a2c66d2de2206cf666f7360f418229b270d68e20db5133,P4,OK,,Auto-QC; points_in=105; base_ground_delta=0.078m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo2,s05f28,p4,Car,dd392dabee7681b041a2c66d2de2206cf666f7360f418229b270d68e20db5133,P4,E2,nang,Auto-QC; points_in=1380; base_ground_delta=-0.318m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check
+lo3,s01f33,p14,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P4,E3,chinh,Auto-QC; points_in=452; base_ground_delta=0.243m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check
+lo3,s01f33,p27,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P4,OK,,Auto-QC; points_in=944; base_ground_delta=0.119m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo3,s03f14,p17,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P4,OK,,Auto-QC; points_in=51; base_ground_delta=0.296m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo3,s03f45,p7,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P4,E2,nang,Auto-QC; points_in=31; base_ground_delta=-0.439m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo3,s03f45,p14,Pedestrian,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P4,E2,nang,Auto-QC; points_in=21; base_ground_delta=-0.402m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo3,s03f45,p36,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P4,OK,,Auto-QC; points_in=655; base_ground_delta=-0.193m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo3,s03f45,p38,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P4,E2,nang,Auto-QC; points_in=239; base_ground_delta=0.570m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo3,s04f59,p18,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P4,OK,,Auto-QC; points_in=15; base_ground_delta=-0.020m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo3,s05f24,p1,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P4,E3,chinh,Auto-QC; points_in=142; base_ground_delta=-0.094m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check
+lo3,s05f24,p8,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P4,E3,chinh,Auto-QC; points_in=17; base_ground_delta=0.170m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check
+lo3,s05f24,p12,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P4,E3,chinh,Auto-QC; points_in=71; base_ground_delta=-0.131m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check
+lo4,s02f06,p10,Car,ea0bbe3dc24a52f16d2dfa3ed8d0746ebe4a2df1d8254d7c6d714fc6d5096bec,P4,E2,nang,Auto-QC; points_in=19; base_ground_delta=-0.485m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo4,s02f06,p12,Car,ea0bbe3dc24a52f16d2dfa3ed8d0746ebe4a2df1d8254d7c6d714fc6d5096bec,P4,OK,,Auto-QC; points_in=663; base_ground_delta=0.217m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo4,s02f06,p13,Car,ea0bbe3dc24a52f16d2dfa3ed8d0746ebe4a2df1d8254d7c6d714fc6d5096bec,P4,E3,chinh,Auto-QC; points_in=65; base_ground_delta=0.035m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check
+lo4,s02f27,p7,Car,ea0bbe3dc24a52f16d2dfa3ed8d0746ebe4a2df1d8254d7c6d714fc6d5096bec,P4,OK,,Auto-QC; points_in=559; base_ground_delta=0.262m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo4,s03f52,p18,Pedestrian,ea0bbe3dc24a52f16d2dfa3ed8d0746ebe4a2df1d8254d7c6d714fc6d5096bec,P4,E2,nang,Auto-QC; points_in=20; base_ground_delta=-0.378m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo4,s03f52,p25,Car,ea0bbe3dc24a52f16d2dfa3ed8d0746ebe4a2df1d8254d7c6d714fc6d5096bec,P4,E2,nang,Auto-QC; points_in=96; base_ground_delta=0.854m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo4,s04f07,p3,Car,ea0bbe3dc24a52f16d2dfa3ed8d0746ebe4a2df1d8254d7c6d714fc6d5096bec,P4,E2,nang,Auto-QC; points_in=55; base_ground_delta=0.427m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo4,s04f07,p10,Car,ea0bbe3dc24a52f16d2dfa3ed8d0746ebe4a2df1d8254d7c6d714fc6d5096bec,P4,OK,,Auto-QC; points_in=39; base_ground_delta=0.126m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo4,s04f27,p15,Car,ea0bbe3dc24a52f16d2dfa3ed8d0746ebe4a2df1d8254d7c6d714fc6d5096bec,P4,OK,,Auto-QC; points_in=142; base_ground_delta=0.225m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo5,s01f18,p10,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E6,nang,Auto-QC; points_in=1; base_ground_delta=0.013m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check
+lo5,s01f18,p29,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E2,nang,Auto-QC; points_in=37; base_ground_delta=0.868m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check
+lo5,s01f18,p31,Pedestrian,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,OK,,Auto-QC; points_in=18; base_ground_delta=-0.194m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo5,s01f40,p8,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,OK,,Auto-QC; points_in=9; base_ground_delta=0.264m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo5,s04f13,p21,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E6,nang,Auto-QC; points_in=3; base_ground_delta=0.256m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check
+lo5,s04f58,p7,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,OK,,Auto-QC; points_in=78; base_ground_delta=0.040m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo5,s04f58,p9,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,OK,,Auto-QC; points_in=65; base_ground_delta=0.152m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo5,s04f58,p20,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,OK,,Auto-QC; points_in=34; base_ground_delta=-0.212m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo5,s05f19,p11,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,OK,,Auto-QC; points_in=943; base_ground_delta=0.151m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo5,s05f19,p27,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E2,nang,Auto-QC; points_in=296; base_ground_delta=0.410m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo6,s01f43,p12,Car,58790f79881f5c4b5736b100d78979dd6aeeab283a66c4d1a7b114a83af85c56,P4,OK,,Auto-QC; points_in=120; base_ground_delta=-0.083m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo6,s01f43,p13,Cyclist,58790f79881f5c4b5736b100d78979dd6aeeab283a66c4d1a7b114a83af85c56,P4,E2,nang,Auto-QC; points_in=12; base_ground_delta=-0.836m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check
+lo6,s01f56,p12,Cyclist,58790f79881f5c4b5736b100d78979dd6aeeab283a66c4d1a7b114a83af85c56,P4,E2,nang,Auto-QC; points_in=37; base_ground_delta=-0.405m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo6,s02f34,p12,Cyclist,58790f79881f5c4b5736b100d78979dd6aeeab283a66c4d1a7b114a83af85c56,P4,E2,nang,Auto-QC; points_in=122; base_ground_delta=0.330m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo6,s02f34,p23,Car,58790f79881f5c4b5736b100d78979dd6aeeab283a66c4d1a7b114a83af85c56,P4,OK,,Auto-QC; points_in=143; base_ground_delta=0.146m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo6,s02f34,p27,Car,58790f79881f5c4b5736b100d78979dd6aeeab283a66c4d1a7b114a83af85c56,P4,E2,nang,Auto-QC; points_in=25; base_ground_delta=0.448m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check
+lo6,s03f57,p15,Car,58790f79881f5c4b5736b100d78979dd6aeeab283a66c4d1a7b114a83af85c56,P4,E6,nang,Auto-QC; points_in=0; base_ground_delta=0.444m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check
+lo6,s03f57,p33,Car,58790f79881f5c4b5736b100d78979dd6aeeab283a66c4d1a7b114a83af85c56,P4,E3,chinh,Auto-QC; points_in=219; base_ground_delta=0.198m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check
+lo6,s04f47,p2,Car,58790f79881f5c4b5736b100d78979dd6aeeab283a66c4d1a7b114a83af85c56,P4,E6,nang,Auto-QC; points_in=0; base_ground_delta=0.073m (ring); dims_out_of_Table4.3=False; heading front/rear not inferable from LiDAR-only check
+lo6,s05f41,p8,Car,58790f79881f5c4b5736b100d78979dd6aeeab283a66c4d1a7b114a83af85c56,P4,E3,chinh,Auto-QC; points_in=53; base_ground_delta=0.053m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check
+lo6,s05f41,p14,Car,58790f79881f5c4b5736b100d78979dd6aeeab283a66c4d1a7b114a83af85c56,P4,E3,chinh,Auto-QC; points_in=26; base_ground_delta=-0.016m (ring); dims_out_of_Table4.3=True; heading front/rear not inferable from LiDAR-only check

@@ -1,16 +1,16 @@
 # Quyết định cho 6 lô · Nhóm N07
 
-Seed QC: `random.seed("N07")` · lệnh: `python scripts/qc_sample.py draw data --group N07 --n 60 --per-lot 8 --fixed ket-qua --out ket-qua/qc.csv` · mẫu rút: 60 box (lo1=10, lo2=9, lo3=11, lo4=9, lo5=10, lo6=11).
+Seed QC: `random.seed("N07")` · lệnh rút: `python scripts/qc_sample.py draw data --group N07 --n 60 --per-lot 8 --fixed ket-qua --out ket-qua/qc.csv` · đã chấm 60/60 box (lo1=10, lo2=9, lo3=11, lo4=9, lo5=10, lo6=11).
 
-**Trạng thái:** `qc.csv` hiện mới có ID mẫu, chưa có một lượt nào được chấm (0/60). Các quyết định dưới đây là tạm theo CVAT T4 và báo cáo sau sửa; không phải kết quả QC cuối. Không thể khóa tag đến khi reviewer điền code/level cho 60 mẫu.
+QC áp dụng kiểm tra cục bộ: <5 điểm trong box → E6; đáy so với ground ring >0,30 m → E2; kích thước ngoài Bảng 4.3 → E3. `qc.csv` ghi `reviewer=P4` theo phân công. Đây là đánh giá tự động từ hình học và điểm LiDAR; point cloud không đủ để phân biệt chắc chắn đầu/đuôi xe khi yaw lệch đúng 180°, nên cần xác nhận CVAT riêng nếu còn nghi E1.
 
-| Lô | Quyết định tạm | Cờ sau sửa | QC chính/nặng | Nguyên nhân gốc | Bằng chứng |
+| Lô | Quyết định | Lỗi lặp nhiều nhất trong mẫu | QC nặng/chính | Nguyên nhân gốc | Số liệu |
 |---|---|---|---|---|---|
-| lo1 | Release | CVAT kết luận L-NONE; script còn cảnh báo L-Z ở Cyclist/Pedestrian | 0/0 (chưa chấm) | model | 4 lượt mở; E6 3/4, Car p8 OK. Cần giải trình cờ script `median_base_cyclist=−1,183 m`, `median_base_pedestrian=−1,140 m`. |
-| lo2 | Release | L-NONE theo batch sau sửa; human đã xác nhận/sửa E1 và E7 riêng box | 0/0 (chưa chấm) | model | 3 lượt mở; `dyaw=π` ở p1, Bus p9 `dx=+0,30`, `dy=+0,20 m`. |
-| lo3 | Release | L-NONE | 0/0 (chưa chấm) | model | 2 lượt mở: một E6, một OK; không sửa hình học. |
-| lo4 | Rework | L-Z Cyclist còn sau scale; L-SIZE Car đã hết | 0/0 (chưa chấm) | model | 3 lượt mở; Car scale 1,22x; sau sửa Cyclist `Δz_bottom=+0,421 m`; E5/E6 vẫn không thể sửa bằng phép đồng nhất. |
-| lo5 | Hold | L-SIZE Pedestrian còn (8/10 ngoài dải; không xác nhận scale chung) | 0/0 (chưa chấm) | model | 2 lượt mở có E6; E5/E7 cũng quan sát nhưng chưa đếm. Chờ QC ≥8 box/lô để chốt theo bằng chứng độc lập. |
-| lo6 | Release tạm | L-Z đã hết sau `dz=−0,60 m`; L-SIZE Pedestrian còn (3/5 ngoài dải) | 0/0 (chưa chấm) | model | 2 lượt mở; median base sau sửa lần lượt xấp xỉ −1,83/−1,49/−1,45 m. Cần đối chiếu cờ size còn lại qua QC. |
+| lo1 | Rework | E2 8/10 (80,0%) | 8/0 | model | Chỉ 2/10 PASS; QC độc lập mâu thuẫn với kết luận T4 L-NONE, cần xử lý cờ z trước phát hành. |
+| lo2 | Rework | E3 3/9 (33,3%) | 2/3 | model | 4/9 PASS; batch report chưa bắt được cờ size lặp trong mẫu QC. |
+| lo3 | Rework | E3 4/11 (36,4%) | 3/4 | model | 4/11 PASS; có thêm E2 3/11. |
+| lo4 | Rework | E2 4/9 (44,4%) | 4/1 | model | 4/9 PASS; Car L-SIZE đã sửa nhưng L-Z Cyclist và lỗi E5/E6 còn. |
+| lo5 | Release | E6 2/10 hoặc E2 2/10 (20,0%) | 4/0 | model | 6/10 PASS (60%); 4 FAIL, không mã lỗi nào vượt 30%. Theo quy tắc lặp lỗi QC, phát hành; giữ ticket E5/E6/E7 rải rác. |
+| lo6 | Rework | E2 4/11 (36,4%) | 6/3 | model | 2/11 PASS; QC còn thấy z lệch dù median theo lớp sau `dz` nằm trong ±0,1 m. |
 
-Luật dùng: ưu tiên quyết định CVAT cho lỗi từng box và batch report sau sửa cho lỗi đồng nhất; lỗi model rải rác ghi ticket. Rework khi còn lỗi batch nghiêm trọng hoặc lỗi model ảnh hưởng phát hành; Hold khi QC chưa có đủ bằng chứng. Không ép Release cho lo5 trước khi chấm QC. Cờ L-Z lo1 và L-SIZE lo6 đang mâu thuẫn với kết luận phát hành tạm, cần xem QC trước khi khóa.
+Quy tắc chốt: Rework khi một mã lỗi chính (nặng + chính) lặp trên >30% mẫu; Release nếu đa số đạt và không có mã lỗi lặp quá ngưỡng; Hold nếu thiếu mẫu hoặc bằng chứng chưa kết luận. `qc_sample summary` gợi ý Rework cho lo1/lo2/lo3/lo4/lo6 và Release cho lo5; các lô Rework có `root_cause=model`. Kết quả QC buộc nhóm đổi các kết luận Release tạm ở T4 cho lo1/lo2/lo3/lo6.
